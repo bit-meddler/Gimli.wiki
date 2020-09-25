@@ -1,0 +1,7 @@
+MoCap System
+The MoCap system will have a device that governs Sync of the Cameras, and a bunch of Cameras themselves.  The cameas emit various flavours of data packet, and receive C&C messages.  the Sync device will do the same.
+
+midget - Aquisition and Camera control
+The "Arbiter" acts as a Communications broker, it will have a number of pluggable "comunicators" that speak to the Cameras (and Sync system), and frame Assembly managers (eg. DetMan) that accept the data coming from the Cameras and  does _the right thing_™.
+
+Command and Control of the Arbiter - and thus the cameras - is done by a very simple "platonic" verb / noun language sent as plan text (bytes).  this is done on top of ZMQ req/rep and pub/sub channels.  A Client such as the [[Cam Control UI]] will make a req/rep link to the arbiter, and then subscribe to various topics, such as centroids and system state / topology changes.  Several camctrls could be running, so several operators can setup the system or QA the centroid stream.

@@ -10,4 +10,6 @@ I've got to close the 30 Tabs I have open while researching MVC:
 * https://code.qt.io/cgit/qt/qtbase.git/tree/examples/widgets/itemviews/chart/mainwindow.cpp?h=5.15
 * https://doc.qt.io/qt-5/modelview.html
 * http://neurochannels.blogspot.com/2015/01/pyside-tree-0-building-simple-tree-in.html
+* https://stackoverflow.com/questions/47107703/how-to-replace-the-qlistwidgets-icons-with-a-custom-widget
+* https://doc.qt.io/qt-5/qlistview.html
 * https://forum.qt.io/topic/28672/solved-hide-leafs-in-qtreeview/5

@@ -1,3 +1,7 @@
 Welcome to the midget wiki!
 
 [[General architecture concept]].
+
+
+_Of limited interest_
+[[Dev Blog]]

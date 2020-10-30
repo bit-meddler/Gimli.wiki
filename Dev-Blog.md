@@ -1,0 +1,3 @@
+# 201030 - Day off.
+## After about a month of shooting, we're on a hiatus and I'm on a break.
+So what better time than to gat back into OpenGL.  This is going to be somewhat important for visualizing everything to do with this project...

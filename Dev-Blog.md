@@ -1,3 +1,19 @@
+# 201114 - Been thinking about this all week
+## camera views not working...
+Begged at work for help, got a huge Nope.  Thanks Bozos :(.  After a few evenings of banging my head on it, it was just GL_DEPTH_TEST that was inhibiting me drawing a bunch of ortho projections.  Doesn't help the bigger problem that the approach to multiple camera views is probably bad.  Meh, guess I know who not to ask for help in the future.
+
+## first commit on the algo branch
+Fuck Yher!
+
+Bashed out a probably-not-that-good algo to label a 5-Mkr wand.  I'll see if I can get ID colouring working in the camView, then we'll see.  This could be a cool launching point for an "offline camera viewer", so we could test the timeline and load and examine files without running a simArbiter, or an Arbiter and some simCams.
+
+## Todo
+* Should revisit the sysMan.  It's growing in importance - it will need to deal with several "Genus" of hardware types - and of these, marshal "Rank"s of camera types into contagious groups so we can do normalizations of the cameras detections (scale to Hz-NDC, re-centre for wide sensors) in vectorized blocks.  Improve the C&C Protocol too please.
+* OK QtMVC is pretty cool.  My brutal training at the hands of CD suggests I should use primitive datatypes, rather than objects / nodes / etc.  Though the Node approach seems to work - maybe we should go with it for now.
+* `QListView` with delegates.  Good way to replace the camStatusView.  Could share Selection, etc with the model.  Also using `QWidget.update()` would selectively redraw visible items, where as currently we draw everything.
+* Custom `QSelectionModel`.  To enable a "Primary Selection" or "Lead Item" model.  Similar to Maya, MotionBuilder, Blade, ...
+* Modern OpenGL... uh you swine.  So the "circle" geometry shader doesn't seem to work. Not sure why.  How to colour IDs????? it's looking like an array of vec3 colours indexed by ID.  I should stop worrying about this, with 10 performers with 77 markers and some space for UI, we're talking less than 10k bytes of video memory.  But it will be a pain re-marsheling the VBO when subjects change.
+
 # 201030 - Day off.
 ## After about a month of shooting, we're on a hiatus and I'm on a break.
 So what better time than to gat back into OpenGL.  This is going to be somewhat important for visualizing everything to do with this project...

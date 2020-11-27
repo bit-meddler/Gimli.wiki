@@ -1,6 +1,22 @@
+# 201127 - Long weekend
+What better way to unwind after a few stressful weeks at work than by banging my head against multi-view camera calibration.
+## Some todos...
+* adopt Qt MVC for scene management
+* Nodes
+* Node Attributes UI
+* Custom QListView for camera Info
+* Shared QSelectionModel
+* "lead" Node Highlighting
+* GLCameraPanel subscribes to selection model
+That should let me procrastinate enough not to touch...
+
+## Camera calibration
+I should write a Wiki page about this, that would be good procrastination too...
+
+
 # 201114 - Been thinking about this all week
 ## camera views not working...
-Begged at work for help, got a huge Nope.  Thanks Bozos :(.  After a few evenings of banging my head on it, it was just GL_DEPTH_TEST that was inhibiting me drawing a bunch of ortho projections.  Doesn't help the bigger problem that the approach to multiple camera views is probably bad.  Meh, guess I know who not to ask for help in the future.
+Begged at work for help, got a Nope.  Thanks Bozos :(.  After a few evenings of banging my head on it, it was just GL_DEPTH_TEST that was inhibiting me drawing a bunch of ortho projections.  Doesn't help the bigger problem that the approach to multiple camera views is probably bad.  Meh, guess I know who not to ask for help in the future.
 
 ## first commit on the algo branch
 Fuck Yher!

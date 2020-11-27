@@ -10,7 +10,7 @@ What better way to unwind after a few stressful weeks at work than by banging my
 * GLCameraPanel subscribes to selection model
 That should let me procrastinate enough not to touch...
 
-## Camera calibration
+## [[Camera Calibration]]
 I should write a Wiki page about this, that would be good procrastination too...
 
 

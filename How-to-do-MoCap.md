@@ -1,6 +1,6 @@
 Ok, assuming we've got some cameras, syncronized, streaming some detections to our system...
 
-We'll need to [[Calibrate]] the cameras using one of the established methods.
+We'll need to [[Calibrate|Camera_Calibration]] the cameras using one of the established methods.
 
 With calibrated cameras, we can reconstruct some 3D points.
 

@@ -1,2 +1,24 @@
 Wherein we discuss methods of performing a Camera Calibration.  Sadly, I don't have Andrew Zisserman on hand, so this is going to be much more of a "Layman's Guide to Computer Vision"...
 
+
+# Currently known MoCap Calibration routines
+## Sputnik with Dynamic refinement
+The Sputnik is an item of unique appearance, and has many markers.  A possible design is a square with markers at each corner then asymmetric patterns of extra markers on each edge.  When viewed from a camera each visible marker can be Identified manually.  The positions of the markers are known, and the device is placed at the origin of the volume.  All cameras need to see the Sputnik to 'prime' their place in 3D.
+
+Then a wand wave is conducted, this can use 1, 3, or 5 marker wand types. We can build up a good number of corresponding points with the wand wave, and refine the camera calibration from these.
+
+## Survey and dynamic refinement
+Known survey points are marked on the studio floor, and 'tapped' with the wand.  They could be sampled by a confederate at the computer pressing a key when the mark is touched, or by detecting when the wand is still for a period of time, then emitting a signal so the waver k owe to move on.  The survey points have know position in the volume, so prime the cameras.  Not all cameras will see all the points.  Seeing 4 (4x3D positions) will give 12 equations, so enough to solve a 4x3 Projection Matrix.
+
+The Dynamic wave is as before.
+
+## Dynamic wave with Origin alignment
+I believe this is the most common method in commercial software.
+A 3 or 5 marker wand is waved.  The arrangement of the markers is asymmetric, such that it can be reliably detected and labeled in software.
+
+Somehow the cameras are calibrated, usually one camera will be placed arbitrarily (at the origin, looking into z for instance) it's extrinsics are locked and the other cameras calibrate with respect to its position.
+
+Once calibrated, the origin is set by placing a known object at the position, and the cameras are adjusted into the correct positions.
+
+The steps could be reversed perhaps, with a small number of cameras seeing the object at the origin, and taking this as a "priming" 3D position.  Then as previously discussed the dynamic calibration brings all cameras into this coordinate system.
+

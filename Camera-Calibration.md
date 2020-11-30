@@ -22,3 +22,15 @@ Once calibrated, the origin is set by placing a known object at the position, an
 
 The steps could be reversed perhaps, with a small number of cameras seeing the object at the origin, and taking this as a "priming" 3D position.  Then as previously discussed the dynamic calibration brings all cameras into this coordinate system.
 
+# Resources
+A cheeky list of slides sets from various Universitys, and 3rd Party Projects attempting to solve the calibration problem.  Most seem to want to cheat by using 20+ 3D Known points to solve PnP with, and no-one is willing to boot from sparse 2D Correspondences...
++ Student work: https://github.com/sreenithy/Camera-Calibration/blob/master/Calibrartion_sree%20.ipynb
++ My Hero Michael Black's CV Course at Brown: http://cs.brown.edu/courses/cs143/2009/syllabus.htm
++ Camera Calibration with RANSAC (Brown): https://cs.brown.edu/courses/csci1430/proj5/
++ Szeliski's Book: http://szeliski.org/Book/
++ Amazing VISUAL tutorial on Linear Algebra (Basic): http://immersivemath.com/ila/ch03_dotproduct/ch03.html
++ Full course slide set: http://cmp.felk.cvut.cz/cmp/courses/TDV/2013W/lectures/tdv-2013-all.pdf
++ O'Reilly chapter on Pin-Hole Camera model: https://www.oreilly.com/library/view/programming-computer-vision/9781449341916/ch04.html
+
+
+

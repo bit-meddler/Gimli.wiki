@@ -1,3 +1,6 @@
+# 201201 - Results of the weekend...
+Nothing.  I spent days working on an RQ factorization in order to recover the K and RT Matrices from a Projection matrix.  I think it might work, but my maths isn't good enough to be confident.  Not yet ready to commit to the algo branch.
+
 # 201127 - Long weekend
 What better way to unwind after a few stressful weeks at work than by banging my head against multi-view camera calibration.
 ## Some todos...
@@ -16,7 +19,7 @@ I should write a Wiki page about this, that would be good procrastination too...
 
 # 201114 - Been thinking about this all week
 ## camera views not working...
-Begged at work for help, got a Nope.  Thanks Bozos :(.  After a few evenings of banging my head on it, it was just GL_DEPTH_TEST that was inhibiting me drawing a bunch of ortho projections.  Doesn't help the bigger problem that the approach to multiple camera views is probably bad.  Meh, guess I know who not to ask for help in the future.
+Begged at work for help, got a Nope.  Thanks guys :(.  After a few evenings of banging my head on it, it was just GL_DEPTH_TEST that was inhibiting me drawing a bunch of ortho projections.  Doesn't help the bigger problem that the approach to multiple camera views is probably bad.  Meh, guess I know who not to ask for help in the future.
 
 ## first commit on the algo branch
 Fuck Yher!

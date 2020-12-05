@@ -1,3 +1,6 @@
+# 201205 - Just type something
+Feeling really low in the Motivation stakes.  Who knew it was so hard to write a fully featured 3D Application?  I really don't like the look of the current MVC/Node strategy, but in balance it's got to be better than the current Bodge that's in there at the moment...
+
 # 201201 - Results of the weekend...
 Nothing.  I spent days working on an RQ factorization in order to recover the K and RT Matrices from a Projection matrix.  I think it might work, but my maths isn't good enough to be confident.  Not yet ready to commit to the algo branch.
 

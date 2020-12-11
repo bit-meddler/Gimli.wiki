@@ -1,3 +1,12 @@
+# 201211 - IT'S CHRIIIIIIIIIIIIIISTMAAAAAAAAAAAAAAAAASS
+On Holiday till Jan 2021 now, and had an unexpected burst of activity this morning.  Brought more and more of the UI into MVC land, and starting to trim away the really bad hacks used to get something displaying - now it's just down to the quite bad hacks.
+
+There is still so much to do, like a prioritized selection system with additional drawing hints.
+
+Oh and a 3D Viewer to see if the camera calibration has worked...
+
+Oh and er, the whole Camera Calibration as well.
+
 # 201205 - Just type something
 Feeling really low in the Motivation stakes.  Who knew it was so hard to write a fully featured 3D Application?  I really don't like the look of the current MVC/Node strategy, but in balance it's got to be better than the current Bodge that's in there at the moment...
 

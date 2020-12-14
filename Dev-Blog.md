@@ -1,3 +1,6 @@
+# 201214 - Don't feel like code grinding
+It's just bringing the glCamViewer and attr editor into the MVC world, but I can't get excited by it.  Been kicking around some ideas for camera calibration.  Got too man 1/2 baked ideas hanging out in the branches, I should just merge to the mainline.
+
 # 201211 - IT'S CHRIIIIIIIIIIIIIISTMAAAAAAAAAAAAAAAAASS
 On Holiday till Jan 2021 now, and had an unexpected burst of activity this morning.  Brought more and more of the UI into MVC land, and starting to trim away the really bad hacks used to get something displaying - now it's just down to the quite bad hacks.
 

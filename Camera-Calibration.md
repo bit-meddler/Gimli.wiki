@@ -22,6 +22,11 @@ Once calibrated, the origin is set by placing a known object at the position, an
 
 The steps could be reversed perhaps, with a small number of cameras seeing the object at the origin, and taking this as a "priming" 3D position.  Then as previously discussed the dynamic calibration brings all cameras into this coordinate system.
 
+## Current work on Calibration
+I accept I'm not a good mathematician, but I can still make some work on getting good data and some kind of algorithm to execute the calibration.  Big burst of work on this and here's the commit comment:
+
+I'm  quite pleased with that, the idea is that we can get pairs of cameras, and perform a "stereo" calibration (which seems to be a well know procedure).  one camera 'Left' will be locked at the origin looking in some bogus direction, the other 'Right' will be transformed into a _sort of correct_ position in Left's coordinate system.  Once we have some pairs - say AB, CD, EF, GH - we pick one and look for the camera with most frames matching one of it's members, so for AB, we check AC, AD, AE, AF, AG, AH, BC, BD, BE, BF, BG, BH.  Once with have 'link' - say AD - we calibrate D into A's system, update other camera in the pair into A's system, then knowing the CD relationship, transform C into A's system (knowing CD, and the change in D).  Then we do it again... find a link for ABCD and EFGH - say BH - solve, update ACD into B, and then transform EFG into B.
+
 # Resources
 A cheeky list of slides sets from various Universitys, and 3rd Party Projects attempting to solve the calibration problem.  Most seem to want to cheat by using 20+ 3D Known points to solve PnP with, and no-one is willing to boot from sparse 2D Correspondences...
 + Student work: https://github.com/sreenithy/Camera-Calibration/blob/master/Calibrartion_sree%20.ipynb

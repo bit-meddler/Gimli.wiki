@@ -1,4 +1,4 @@
-# 201629 - Bit of a lul
+# 201229 - Bit of a lul
 Actually, I really need a good Timeline Widget. @TAF made a prototype, I had some ideas about overloading a slider, we never decided how the "magnification" scrollbar might work.  Well, this needs doing now because...
 
 It's time for an "Offline" App - camCalibrate.py.  This will load a capture file (of a wand wave) and present some options: Label all, interactive label.  There will be a "Calibration" Editor that will do some stuff, the glCamViewer might need a bit of an update, and we'll need a glSceneViewer to navigate a 3D scene, and visualize the cameras as they get calibrated and refined.  This App needs to be quite "low friction" as I'll probably be requesting help from better mathematicians to get the calibration code working.

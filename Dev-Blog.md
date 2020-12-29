@@ -1,5 +1,17 @@
+# 201629 - Bit of a lul
+Actually, I really need a good Timeline Widget. @TAF made a prototype, I had some ideas about overloading a slider, we never decided how the "magnification" scrollbar might work.  Well, this needs doing now because...
+
+It's time for an "Offline" App - camCalibrate.py.  This will load a capture file (of a wand wave) and present some options: Label all, interactive label.  There will be a "Calibration" Editor that will do some stuff, the glCamViewer might need a bit of an update, and we'll need a glSceneViewer to navigate a 3D scene, and visualize the cameras as they get calibrated and refined.  This App needs to be quite "low friction" as I'll probably be requesting help from better mathematicians to get the calibration code working.
+
+_Wild idea_ - Make Editors Nodes under the outliner?
+
+# 201226 - Big push on MVC
+Think I've got most of the loose ends of the MVC system tied up, and trying a new way of separating UI from Implementation for the attr editor - this is going to need some more work I think, as we add attrs that are not being sent to cameras over a C&C system, they need to update "model" state, and also need to save out "Hardware config" files, and load them (and publish to the Arbiter).
+
+Got a bit of a better handle on how to conceptualize the Arbiter and the "Agents" that will attach to it (Cam Control, det receiver, transport control...)  Also thinking about zeroconf to let the Arbiter announce it's presence on the network, and agents to attach to it automagicly.  This could help do the IPC magic on Linux with ZMQ.
+
 # 201214 - Don't feel like code grinding
-It's just bringing the glCamViewer and attr editor into the MVC world, but I can't get excited by it.  Been kicking around some ideas for camera calibration.  Got too man 1/2 baked ideas hanging out in the branches, I should just merge to the mainline.
+It's just bringing the glCamViewer and attr editor into the MVC world, but I can't get excited by it.  Been kicking around some ideas for camera calibration.  Got too many 1/2 baked ideas hanging out in the branches, I should just merge to the mainline.
 
 # 201211 - IT'S CHRIIIIIIIIIIIIIISTMAAAAAAAAAAAAAAAAASS
 On Holiday till Jan 2021 now, and had an unexpected burst of activity this morning.  Brought more and more of the UI into MVC land, and starting to trim away the really bad hacks used to get something displaying - now it's just down to the quite bad hacks.

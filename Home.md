@@ -6,3 +6,4 @@ Project Documentation
 
 _Of limited interest:_
 * [[Dev Blog]]
+* [[Acknowledgments]]

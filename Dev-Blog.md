@@ -1,3 +1,6 @@
+# 210210 - Bit of a lul
+Actually, a massive lul.  Too much going on at work and I just don't feel like programming after spending all week on it.
+
 # 201229 - Bit of a lul
 Actually, I really need a good Timeline Widget. @TAF made a prototype, I had some ideas about overloading a slider, we never decided how the "magnification" scrollbar might work.  Well, this needs doing now because...
 

@@ -1,5 +1,8 @@
+# 210220 - 'Calibration explorer'
+After kicking around the calibration algo a bit, I think I need a standalone 3D App to visualise camera calibrations, and the formation of the Projection matrix / it's decomposition into [K,RT] matrices.  The OpenGL end is probably going to be a bit beyond me as well.
+
 # 210210 - Bit of a lul
-Actually, a massive lul.  Too much going on at work and I just don't feel like programming after spending all week on it.
+Actually, a massive lul.  Too much going on at work and I just don't feel like programming after spending all week on it.  But I have made a push on improving documentation a bit, in the hope that I can recruit additional contributors.
 
 # 201229 - Bit of a lul
 Actually, I really need a good Timeline Widget. @TAF made a prototype, I had some ideas about overloading a slider, we never decided how the "magnification" scrollbar might work.  Well, this needs doing now because...

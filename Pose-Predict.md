@@ -7,4 +7,4 @@ A problem with this strategy is that the 'body' of the Subject will occlude some
 In an 'offline' situation it would be reasonable to draw a 3D Scene from the camera's position and then only project the visible markers, but with 70 cameras at 120fps this might not be possible on the mocap stage.
 
 ## Majority Vote
-If we could combine pose prediction and 2D Prediction with a third data point, we could instigate majority voting for initial frame labelling.
+If we could combine pose prediction and [[2D Prediction|Tracking-2D]] with a third data point, we could instigate majority voting for initial frame labelling.

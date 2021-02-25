@@ -1,8 +1,14 @@
-# Welcome to the midget wiki!
-Project Documentation
+# Welcome to the Midget wiki!
+
+Project Documentation:
 * [[General architecture concept]]
 * [[How to do MoCap]]
 
+Applications in the Midget suite:
+* [[Arbiter]]
+* [[CamControls]]
+* [[simArbiter]]
+* [[CalibrationExplorer]]
 
 _Of limited interest:_
 * [[Dev Blog]]

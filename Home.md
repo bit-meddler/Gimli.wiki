@@ -3,6 +3,7 @@
 Project Documentation:
 * [[General architecture concept]]
 * [[How to do MoCap]]
+* [[MoCap system Wishlist]]
 
 Applications in the Midget suite:
 * [[Arbiter]]

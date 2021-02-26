@@ -38,6 +38,15 @@ This is a "Template" definition of Skeleton, Marker Attachment, Solving paramete
 ### Osseus
 A Skeleton definition, it may also encode the marker connectivity to skeleton segments.
 
+### Junctura
+Reserved for 'Linkage' type application.
+
+### Praecepta
+The Rules for 'Fitting' an `Exemplorum` to a `Subject`.
+
+### Convenio
+Reserved for 'Fitting' type application.
+
 ### Certae
 The 'thing' that Identifies a `Subject` (a Performer or Prop).  This might be manually or automatically defined 'sticks', 'linkages', or the 'pattern'.  I previously called it the 'Figureprint'.  In addition to marker distance statistics, we could also search for groups of markers that move in a strongly rigid manner and look for some identifying feature about these groups (`Congregio`?) (like the stupid-ass Vicon Cluster plate, except it's part of the subject - say the head or the shoes).
 

@@ -1,5 +1,5 @@
 # That's a tough one...
-We need to 'Fingerprint' each subject - _Figureprint_ if you will - such that they can be detected and tracked in the swarm of bees that is a load of unidentified reconstructions in the volume.
+We need to 'Fingerprint' each subject - _Figureprint_ if you will - such that they can be detected and tracked in the swarm of bees that is a load of unidentified reconstructions in the volume.  If we only reconstruct _unidentified_ detections, this immediately drops the complexity some what, and minimizes the risk of limbs being labelled into other performer's marker clouds.
 
 # Approaches
 ## Stiff Links
@@ -11,10 +11,13 @@ There could be bad matchings, but it's possible a 'Tree' of conjectures could be
 A Bigger area - say a limb segment - is used and covariance of attached markers is computed, this needs to be matched in a similar way, possibly with multiple conjectures, to ID the Subject.
 
 ## Tracking Plate
-This method is disingenuous and is **BANNED** in this project.
+Placing a uniquely configured Rigid plate on the subject will help them be identified.  This method is disingenuous and is **BANNED** in this project.  It means there are an unnecessary bunch of markers floating around the volume that could 'steal' labellings from Real markers; Further if a single marker falls from the plate it must be replaced perfectly, or the plate would need to be recalibrated; if we are doing stunts the plate is a hazard to the performer's health; 
 
 ## Manually assisted ID
 Lasso select a performer's Marker cloud and then select the Subject in the UI and 'Boot'.
 
 ## Kirk's method
-Performers stand on a spot in the studio that is their 'home' position.  the system will attempt to ID just the performer attached to that position.  Beam me up!
+Performers stand on a spot in the studio that is their 'home' position.  The system will attempt to ID just the performer attached to that position.  Beam me up!
+
+## Strongly Rigid associations
+The Markers on the head or shoes will have a strongly rigid configuration, and if carefully placed could act as unique Identifiers for the Subject.

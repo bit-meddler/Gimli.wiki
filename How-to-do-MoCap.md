@@ -4,12 +4,12 @@ We'll need to [[Calibrate|Camera-Calibration]] the cameras using one of the esta
 
 With calibrated cameras, we can [[Reconstruct|Reconstruction]] some 3D points.
 
-We need to define a "_Tracking model_" for whatever _Subject_ we will be tracking:
+We need to define a "_[[Tracking model|Tracking-Models]]_" for whatever _'Thing'_ we will be tracking:
 + Organic (Human, Dog, Horse, Human with Arm extensions, Pupett)
 + Rigid (Melee Weapons, Boxes, Sputniks)
 + Rigid-Articulated (Doors, Clapper-board, Davits, the 'Big Bess' Tank)
 
-We need a [[tool|Subject-Creation]] for making Template Tracking Models.
+We need a [[tool|Subject-Creation]] for making _Template_ Tracking Models.
 
 We need to [[fit|Subject-Calibration]] a Template to a Subject.
 

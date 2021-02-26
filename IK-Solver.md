@@ -1,0 +1,1 @@
+To get to the point of solving a skeleton pose from the 3D and 2D detections available, we will already have done a huge amount, but there is still much more to do.

@@ -13,13 +13,15 @@ We need a [[tool|Subject-Creation]] for making _Template_ Tracking Models.
 
 We need to [[fit|Subject-Calibration]] a Template to a Subject.
 
-We need to uniquely [[Identify|Subject-Matching]] the Subject in a scene.
+We need to uniquely [[Identify|Subject-Matching]] the _Tracking Model_ in a scene.
 
-We need to boot the Subject pose from the ID.
+We need to boot the [[Subject pose|IK-Solver]] from the ID'd Points.
 
-We need to [[track|Tracking-2D]] labelled detections or [[predict|Pose-Predict]] a Subject's pose from the previous frames, and re-acquire [[labelling|Label-Project]] when detections go in and out of view.
+We need to [[track|Tracking-2D]] labelled detections or [[predict|Pose-Predict]] a Subject's pose from the previous frame(s), and re-acquire [[labelling|Label-Project]] when detections go in and out of view.  Then [[Solve|IK-Solver]] the pose from the 2D labelled detections.
 
-Some post tools would be nice.
+We need to record the 2D Detections, the 2D Labels, and the Subject's Animation channels for later refinement and export.
+
+Then some post tools would be nice.
  * load a take
  * load a calibration
  * load subjects
@@ -33,3 +35,7 @@ Some post tools would be nice.
  * easily switch subjects / update models
  * create "false" markers to fix gaps / bad data
  * export to Known format
+
+At this point we have an animating skeleton, tracked hopefully in realtime, that could be exported or live-streamed into MotionBuilder for realtime display and feedback.
+
+We could optionally tackle the challenge of Re-Targeting in this system.

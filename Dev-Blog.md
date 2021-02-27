@@ -1,3 +1,10 @@
+# 210227 - Rename, housekeeping, ToDos
+Under advisement from F.T. I've renamed from midget to Gimli.  I think this is still an amusing contrast against 'Giant', and has the added benefit of being a slight reference back to WETA, the foremost users of the Giant MoCap system.
+
+Starting work on the calExplorer App, I've finally tackled uiNodes and clearing up some of the Cruft from a prior implementation of the reconfigurable attribute panel.  Starting to think about how to deal with attrs that are more than just int values that control the MoCap cameras has got me thinking about updating this Panel, and Adding to the library of Widgets, so that we can control boolean, float, vec3, or other classes of attribute.
+
+I think I need a better 'ToDo' list for this project.  I'm doing everything I can on my own, but it's still nibbling around the edges of the bigger questions I'm blocked on till I get help.
+
 # 210220 - 'Calibration explorer'
 After kicking around the calibration algo a bit, I think I need a standalone 3D App to visualise camera calibrations, and the formation of the Projection matrix / it's decomposition into [K,RT] matrices.  The OpenGL end is probably going to be a bit beyond me as well.
 

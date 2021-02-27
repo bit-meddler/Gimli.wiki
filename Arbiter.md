@@ -1,5 +1,5 @@
 # What does it do?
-The Arbiter is the real heart of the Midget MoCap system.  It communicates with camera systems, manages the global system topology, and provides communications interfaces for other software components to attach to.
+The Arbiter is the real heart of the Gimli MoCap system.  It communicates with camera systems, manages the global system topology, and provides communications interfaces for other software components to attach to.
 
 # ToDos
 * So much!

@@ -8,3 +8,5 @@ In an 'offline' situation it would be reasonable to draw a 3D Scene from the cam
 
 ## Majority Vote
 If we could combine pose prediction and [[2D Prediction|Tracking-2D]] with a third data point, we could instigate majority voting for initial frame labelling.
+
+I've got it!  Round one, compare 2D predictions with pose-predicted 3D projections.  If they agree, accept.  If they disagree, ignore.  Both 2D and 3D assigners should be able to return a 0 for "IDK!" situations.  Solve for N iterations using assignments we have, then Project again, with interest in only previously unassigned labels.  We now have 3 votes for ambiguous labblings.  For new detections (not assigned by 2D predictions), these should also be applied.  Solve again.

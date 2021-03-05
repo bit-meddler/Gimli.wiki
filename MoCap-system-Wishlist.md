@@ -18,6 +18,8 @@ Post Wish List:
 * 1-Ray labelling
 * Selective re-tracking of Subjects
   * Selective Labelling of markers
+* Selective application of processes to characters
+ * If I'm working on A & B I don't need to re-solve C, D, and E in the scene.
 * Good Velocity / Cliff limits when labelling
 * "Long operation complete" hint sound effect
 * Posable skeleton to boot tracking

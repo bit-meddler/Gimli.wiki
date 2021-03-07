@@ -1,3 +1,6 @@
+# 210307 - Chipping away at the UI
+Added a few more 'Trait' Data Types and UIs.  Eventually I'll have to hook this up to a backend of some kind, and also update the UI when the data changes / you select different items.  I never realised how complex this all is.
+
 # 210227 - Rename, housekeeping, ToDos
 Under advisement from F.T. I've renamed from midget to Gimli.  I think this is still an amusing contrast against 'Giant', and has the added benefit of being a slight reference back to WETA, the foremost users of the Giant MoCap system.
 

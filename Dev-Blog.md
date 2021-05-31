@@ -1,3 +1,11 @@
+# 210531 - Working on rpiCam
+Took a break from Gimli to re-start work on the rpiCam.  Last week I implemented Connected Components using a vectorized skipping strategy, and all of a sudden I think it might work.  Implemented Hu-Moments this weekend for Centroid calculations.  Having a look now at getting the rpi Camera working again.  It looks like actually hooking into the camera and getting 60fps buffers to push through the Blob detection is going to be a lot harder than the blob detection was itself.  Don't even mention frame sync of multiple pis...
+
+# 210516 - Modern OpenGL
+Why do you make everything so difficult Modern OpenGL? Why?
+
+Got a little spinning cube demo sort of working, got simple 3D Navigation sort of working.  Can't toggle colour based on y-height, which I thought would be easy :S
+
 # 210307 - Chipping away at the UI
 Added a few more 'Trait' Data Types and UIs.  Eventually I'll have to hook this up to a backend of some kind, and also update the UI when the data changes / you select different items.  I never realised how complex this all is.
 

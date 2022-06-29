@@ -1,3 +1,6 @@
+# 220629 - Damn been away too long
+rpiCam stalled embarrassingly, think there is a bug in Connected Components, but the Vectorized NEON stuff is amazing.  Also stalled as there isn't a good PTP setup on the pi... yet, well as of June 24th [And this commit](https://github.com/raspberrypi/firmware/commit/cbcefbc87a72458406c924f44d2525fe76470efb) The CM4 now has a PTP enabled timestamping NIC.  It's a pain I have 4 Pi3B+ as my test-bed.  though if I could enable Soft stamping on them, and get a CM4 to act as the main sync unit, that would be good enough for developing project a bit further.  Maybe a production rpiCam would be based on the CM4 with a custom interface board?
+
 # 210531 - Working on rpiCam
 Took a break from Gimli to re-start work on the rpiCam.  Last week I implemented Connected Components using a vectorized skipping strategy, and all of a sudden I think it might work.  Implemented Hu-Moments this weekend for Centroid calculations.  Having a look now at getting the rpi Camera working again.  It looks like actually hooking into the camera and getting 60fps buffers to push through the Blob detection is going to be a lot harder than the blob detection was itself.  Don't even mention frame sync of multiple pis...
 

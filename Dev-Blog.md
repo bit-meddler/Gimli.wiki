@@ -1,3 +1,8 @@
+# 220702 - Wrote a 'pipeline' Concept UI
+To certain MoCap users it will be **very** familiar, but I need to do something to keep moving along on Gimli.  The idea is that the Post-Processing software will have various _operations_ that one needs to perform on the data, like reconstructing 3D data, booting a labeling hypothesis based on this, tracking the labels through the scene, etc.  The operations are fairly 'rote' so to speak, and could be executed as a batch.  The pipeline UI lets the user sequence a number of operations, with configurable parameters, and then run them all or start running at a given point in the sequence.  Practically, I use the pipeline as a palette of frequently used tools pre-configured to suit the file I work on.
+
+Going deeper into the program I need to think about operations, these also need to hook into the Qt Undo stack.
+
 # 220629 - Damn been away too long
 rpiCam stalled embarrassingly, think there is a bug in Connected Components, but the Vectorized NEON stuff is amazing.  Also stalled as there isn't a good PTP setup on the pi... yet, well as of June 24th [And this commit](https://github.com/raspberrypi/firmware/commit/cbcefbc87a72458406c924f44d2525fe76470efb) The CM4 now has a PTP enabled timestamping NIC.  It's a pain I have 4 Pi3B+ as my test-bed.  though if I could enable Soft stamping on them, and get a CM4 to act as the main sync unit, that would be good enough for developing project a bit further.  Maybe a production rpiCam would be based on the CM4 with a custom interface board?
 
